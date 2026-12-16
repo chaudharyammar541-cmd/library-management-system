@@ -28,6 +28,14 @@ True
 [{'id': 2, 'title': 'Python Basics - Updated'}]
 ```
 
+## Tests
+
+Simple automatic checks prove that adding, finding, updating, and deleting books work:
+
+```bash
+python -m unittest test_books.py
+```
+
 ## What I learned
 
 - Using lists and dictionaries to store records
@@ -35,10 +43,11 @@ True
 - Searching records by ID
 - Updating and deleting records safely, with `True` / `False` results
 - Returning `None` when a record is not found
+- Writing simple automatic tests with `unittest`
 
 ## Status
 
-Basic version complete.
+Basic version complete, with tests.
 
 ## Next improvements
 
