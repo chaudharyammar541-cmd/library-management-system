@@ -57,6 +57,7 @@ if __name__ == "__main__":
     # update its title, delete the other book, then show the list again.
     add_book("Clean Code", 1)
     add_book("Python Basics", 2)
+    add_book("Atomic Habits", 3)
     print(list_books())
     print(find_book(2))
     print(update_book(2, "Python Basics - Updated"))
