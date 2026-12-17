@@ -21,11 +21,11 @@ python books.py
 ## Example output
 
 ```text
-[{'id': 1, 'title': 'Clean Code'}, {'id': 2, 'title': 'Python Basics'}]
+[{'id': 1, 'title': 'Clean Code'}, {'id': 2, 'title': 'Python Basics'}, {'id': 3, 'title': 'Atomic Habits'}]
 {'id': 2, 'title': 'Python Basics'}
 True
 True
-[{'id': 2, 'title': 'Python Basics - Updated'}]
+[{'id': 2, 'title': 'Python Basics - Updated'}, {'id': 3, 'title': 'Atomic Habits'}]
 ```
 
 ## Tests
